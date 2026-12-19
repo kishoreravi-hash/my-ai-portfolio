@@ -1,0 +1,11 @@
+title,author,subject,level,availability,copies,shelf,isbn
+Python Basics for Beginners,John Smith,Programming,Beginner,Available,4,A1,9780000000001
+Learning SQL,Jane Doe,Database,Beginner,Available,2,B2,9780000000002
+Database System Concepts,Abraham Silberschatz,Database,Intermediate,Available,1,B2,9780000000003
+Advanced Database Design,Mark Levene,Database,Advanced,Unavailable,0,B3,9780000000004
+Data Structures in Java,Robert Lafore,Programming,Intermediate,Available,3,A2,9780000000005
+Introduction to Networks,Andrew Tanenbaum,Networking,Beginner,Available,2,C1,9780000000006
+Computer Networks,James Kurose,Networking,Advanced,Unavailable,0,C2,9780000000007
+AI: A Modern Approach,Stuart Russell,Artificial Intelligence,Advanced,Available,1,D1,9780000000008
+Machine Learning Basics,Peter Flach,Artificial Intelligence,Beginner,Available,2,D2,9780000000009
+Clean Code,Robert C. Martin,Software Engineering,Intermediate,Available,2,A3,9780000000010
